@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/logo.webp" alt="skl" width="120" />
+
 # skl
 
 **Self-hosted, cross-harness skill distribution & management.**
