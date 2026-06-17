@@ -40,7 +40,7 @@ brew install loopdoop/tap/skl
 ### npm
 
 ```sh
-npm install -g skl-cli
+npm install -g useskl
 ```
 
 (Installs the `skl` command. The npm package is a thin launcher around the same native binary — no
