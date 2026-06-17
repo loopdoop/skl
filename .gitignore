@@ -1,0 +1,6 @@
+# This repo holds only docs + the issue tracker; release binaries live as
+# GitHub Release assets (uploaded by CI), never committed.
+dist/
+*.tar
+*.deb
+.DS_Store
